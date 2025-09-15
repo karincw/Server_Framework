@@ -1,0 +1,113 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\ServerBase\\Karin_Server\\Server\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{04451704-753E-4677-A930-3555AA229512}|Karin.Network2\\Karin.Network.csproj|c:\\users\\user\\desktop\\serverbase\\karin_server\\server\\karin.network2\\uniquebuffer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04451704-753E-4677-A930-3555AA229512}|Karin.Network2\\Karin.Network.csproj|solutionrelative:karin.network2\\uniquebuffer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{003909D1-956A-4B69-A9D4-7BA2E48BD9A9}|Server\\Server.csproj|c:\\users\\user\\desktop\\serverbase\\karin_server\\server\\server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{003909D1-956A-4B69-A9D4-7BA2E48BD9A9}|Server\\Server.csproj|solutionrelative:server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{003909D1-956A-4B69-A9D4-7BA2E48BD9A9}|Server\\Server.csproj|c:\\users\\user\\desktop\\serverbase\\karin_server\\server\\server\\packethandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{003909D1-956A-4B69-A9D4-7BA2E48BD9A9}|Server\\Server.csproj|solutionrelative:server\\packethandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{003909D1-956A-4B69-A9D4-7BA2E48BD9A9}|Server\\Server.csproj|c:\\users\\user\\desktop\\serverbase\\karin_server\\server\\server\\packetmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{003909D1-956A-4B69-A9D4-7BA2E48BD9A9}|Server\\Server.csproj|solutionrelative:server\\packetmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{003909D1-956A-4B69-A9D4-7BA2E48BD9A9}|Server\\Server.csproj|c:\\users\\user\\desktop\\serverbase\\karin_server\\server\\server\\clientsession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{003909D1-956A-4B69-A9D4-7BA2E48BD9A9}|Server\\Server.csproj|solutionrelative:server\\clientsession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 506,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UniqueBuffer.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\ServerBase\\Karin_Server\\Server\\Karin.Network2\\UniqueBuffer.cs",
+              "RelativeDocumentMoniker": "Karin.Network2\\UniqueBuffer.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\ServerBase\\Karin_Server\\Server\\Karin.Network2\\UniqueBuffer.cs",
+              "RelativeToolTip": "Karin.Network2\\UniqueBuffer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T02:56:41.197Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\ServerBase\\Karin_Server\\Server\\Server\\Program.cs",
+              "RelativeDocumentMoniker": "Server\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\ServerBase\\Karin_Server\\Server\\Server\\Program.cs",
+              "RelativeToolTip": "Server\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T02:56:34.199Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PacketHandler.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\ServerBase\\Karin_Server\\Server\\Server\\PacketHandler.cs",
+              "RelativeDocumentMoniker": "Server\\PacketHandler.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\ServerBase\\Karin_Server\\Server\\Server\\PacketHandler.cs",
+              "RelativeToolTip": "Server\\PacketHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T02:56:33.342Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PacketManager.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\ServerBase\\Karin_Server\\Server\\Server\\PacketManager.cs",
+              "RelativeDocumentMoniker": "Server\\PacketManager.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\ServerBase\\Karin_Server\\Server\\Server\\PacketManager.cs",
+              "RelativeToolTip": "Server\\PacketManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T02:56:32.206Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ClientSession.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\ServerBase\\Karin_Server\\Server\\Server\\ClientSession.cs",
+              "RelativeDocumentMoniker": "Server\\ClientSession.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\ServerBase\\Karin_Server\\Server\\Server\\ClientSession.cs",
+              "RelativeToolTip": "Server\\ClientSession.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T02:56:31.69Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

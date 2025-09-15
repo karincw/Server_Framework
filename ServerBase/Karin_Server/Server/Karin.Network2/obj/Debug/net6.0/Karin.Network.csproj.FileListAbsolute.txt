@@ -1,0 +1,11 @@
+C:\Users\user\Desktop\Karin_Server\Karin_Server\Server\Karin.Network2\bin\Debug\net6.0\Karin.Network.deps.json
+C:\Users\user\Desktop\Karin_Server\Karin_Server\Server\Karin.Network2\bin\Debug\net6.0\Karin.Network.dll
+C:\Users\user\Desktop\Karin_Server\Karin_Server\Server\Karin.Network2\bin\Debug\net6.0\Karin.Network.pdb
+C:\Users\user\Desktop\Karin_Server\Karin_Server\Server\Karin.Network2\obj\Debug\net6.0\Karin.Network.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\Karin_Server\Karin_Server\Server\Karin.Network2\obj\Debug\net6.0\Karin.Network.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\Karin_Server\Karin_Server\Server\Karin.Network2\obj\Debug\net6.0\Karin.Network.AssemblyInfo.cs
+C:\Users\user\Desktop\Karin_Server\Karin_Server\Server\Karin.Network2\obj\Debug\net6.0\Karin.Network.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\Karin_Server\Karin_Server\Server\Karin.Network2\obj\Debug\net6.0\Karin.Network.dll
+C:\Users\user\Desktop\Karin_Server\Karin_Server\Server\Karin.Network2\obj\Debug\net6.0\refint\Karin.Network.dll
+C:\Users\user\Desktop\Karin_Server\Karin_Server\Server\Karin.Network2\obj\Debug\net6.0\Karin.Network.pdb
+C:\Users\user\Desktop\Karin_Server\Karin_Server\Server\Karin.Network2\obj\Debug\net6.0\ref\Karin.Network.dll
